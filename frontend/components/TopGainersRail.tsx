@@ -77,8 +77,8 @@ export default function TopGainersRail({
             <tr>
               <th>Name</th>
               <th className="r">Current</th>
-              <th className="r">\u0394 7D</th>
-              <th className="r">\u0394 30D</th>
+              <th className="r">{`\u0394`} 7D</th>
+              <th className="r">{`\u0394`} 30D</th>
             </tr>
           </thead>
           <tbody>
